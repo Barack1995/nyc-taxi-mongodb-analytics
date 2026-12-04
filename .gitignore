@@ -1,0 +1,7 @@
+data/
+__pycache__/
+mongod.log*
+*.parquet
+*.zip
+taxi_zones/
+taxi_zone_lookup.csv
